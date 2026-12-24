@@ -1,5 +1,5 @@
 # ResBuilder
-
+<img width="565" height="342" alt="res" src="https://github.com/user-attachments/assets/a3304b15-f4f5-408c-8118-ce1830d1a959" />
 ResBuilder is a Windows utility for working with resource files used in SkinPack projects.
 
 Website: https://skinpacks.com/resbuilder/
