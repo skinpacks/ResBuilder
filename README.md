@@ -20,3 +20,5 @@ ResBuilder and each bundled component may have separate copyright owners and lic
 ## Releases
 
 Release downloads will be published here only when the redistribution rights for all included third-party components have been confirmed.
+
+https://skinpacks.com/
